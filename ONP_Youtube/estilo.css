@@ -1,0 +1,416 @@
+body {
+    margin: 0;
+    border: 0;
+    background-color: #0D0D0D;
+}
+
+.topo {
+    width: 100%;
+    display: flex;
+    height: 56px;
+    background-color: #181818;
+}
+
+.topo--container--1 {
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.menu--icon {
+    width: 24px;
+    height: 24px;
+    padding: 20px;
+}
+
+.menu--logo {
+    width: 100px;
+    height: 22px;
+    padding-left: 15px;
+}
+
+.topo--container--2 {
+    display: flex;
+    flex: 2;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.campo--pesquisa {
+    width: 714px;
+    height: 38px;
+    outline: 0;
+    background-color: #0D0D0D;
+    border-bottom-left-radius: 45px;
+    border-top-left-radius: 45px;
+    color: white;
+    padding-left: 15px;
+    border: 1px solid #2A2A2A;
+    box-shadow: none;
+
+}
+
+.botao--pesquisa {
+    height: 38px;
+    width: 78px;
+    border: 0;
+    outline: none;
+    background-color: #2A2A2A;
+    border-bottom-right-radius: 45px;
+    border-top-right-radius: 45px;
+    cursor: pointer;
+}
+
+.botao--microfone {
+    width: 38px;
+    height: 38px;
+    border: 0;
+    outline: none;
+    background-color: #2A2A2A;
+    border-radius: 50%;
+    margin-left: 32px;
+    cursor: pointer;
+}
+
+.icone.botao.pesquisa {
+    width: 24px;
+    height: 24px;
+}
+
+.topo--container--3 {
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 34px;
+}
+
+.avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #912DF5;
+    margin-right: 12px;
+
+}
+
+.icone--cotainer {
+    width: 30px;
+    height: 30px;
+}
+
+.menu {
+    display: flex;
+
+}
+
+nav {
+    width: 88px;
+    height: 309px;
+    background-color: #0F0F0F;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.botao--menu {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.botao--menu button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 0;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.banner {
+    width: 100%;
+    background-image: url("/assets/images/channels4_banner (1).jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.meio--container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+.meio {
+    width: 950px;
+}
+
+.info--canal {
+    height: 148px;
+    display: flex;
+    flex-direction: row;
+}
+
+.info--canal--1 {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.avatar--info {
+    width: 128px;
+    height: 128px;
+    background-color: #912DF5;
+    border-radius: 50%;
+}
+
+.nome--canal--container {
+    display: flex;
+    flex-direction: column;
+    margin-left: 16px;
+
+}
+
+.nome--canal {
+    color: #FFF;
+    font-family: Roboto;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin-right: 10px;
+
+}
+
+.nome--icon {
+    display: flex;
+    flex-direction: row;
+
+}
+
+.numero--inscritos {
+    color: #888;
+    font-family: Roboto;
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin-top: -10px;
+
+}
+
+.info--canal--2 {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+
+}
+
+.botao--subscrabe {
+    display: flex;
+    padding: 12px 24px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 65px;
+    background: #FFF;
+    font-family: Roboto;
+    font-weight: 500;
+    border: 0;
+    outline: 0;
+    cursor: pointer;
+}
+
+.menu--container {
+    display: flex;
+    height: 40px;
+    width: 100%;
+    margin-top: 25px;
+    gap: 15px;
+
+}
+
+.menu--item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    font-family: Roboto;
+    font-size: 15px;
+    color: #8F8F8F;
+    font-weight: 500;
+    border-radius: 2px solid transparent;
+
+}
+
+.menu--item--lupa {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.lupa--menu {
+    width: 25%;
+    margin-bottom: 5px;
+
+}
+
+.menu--item:not(.lupa--menu):hover {
+    color: white;
+    border-bottom: 2px solid #9A9A9A;
+    cursor: pointer;
+}
+
+.trailer--container {
+    height: 118px;
+    display: flex;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.trailer--1 {
+    display: flex;
+    flex: 1;
+}
+
+.video {
+    width: 210px;
+    height: 118px;
+    background-color: #912DF5;
+    border-radius: 8px;
+}
+
+.trailer--2 {
+    display: flex;
+    flex: 3;
+    flex-direction: column;
+}
+
+.nome--video {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+    margin: 0;
+}
+
+.infos--video {
+    color: #8F8F8F;
+    font-family: Roboto;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin-top: 6px;
+}
+
+.desc--video {
+    color: #EFEFEF;
+    font-family: Roboto;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 150%;
+    margin-top: 1px;
+}
+
+.link--video {
+    color: #4994ff;
+}
+
+.sessao {
+    display: flex;
+    height: 251px;
+    margin-top: 30px;
+    flex-direction: column;
+}
+
+.infos--sessao{
+    display: flex;
+    flex-direction: row;
+}
+
+.icon--play {
+    width: 16px;
+    height: 16px;
+    margin-left: 78px;
+    margin-top: 4px;
+}
+
+.play--all{
+    color: #8F8F8F;
+    font-family: Roboto;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin-left: 8px;
+    margin-top: 4px;
+}
+
+.video--container{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-top: 24px;
+}
+
+.nome--video--sessao{
+    font-size: 17px;
+    margin-top: 16px;
+
+}
+
+.nome--sessao--canal{
+    color: #9A9A9A;
+    font-family: Roboto;
+    font-size: 12.5px;
+    font-weight: 500;
+    line-height: 150%;
+    margin: 0;
+}
+
+.check--icon{
+    width: 16px;
+    height: 16px;
+    margin-left: 8px;
+}
+
+.dados--canal{
+    display: flex;
+    flex-direction: row;
+}
+
+.sessao--row-videos{
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+}
